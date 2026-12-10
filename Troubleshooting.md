@@ -5,3 +5,6 @@
 
 ## 2. `pg_isready` loops infinitely
 **Solution:** Check `.env` file. Ensure `POSTGRES_USER` and `POSTGRES_PASSWORD` match in both the DB container and the C++ app environment variables.
+
+## 3. `shellcheck` reports SC2086 (double quote variables)
+**Solution:** Ensure all variables in Bash scripts are wrapped in double quotes, e.g., `"$DB_CONTAINER"`.
