@@ -7,3 +7,7 @@
 - [x] Configured GitHub Actions CI pipeline (`.github/workflows/ci.yml`)
 - [x] Finalized `README.md`, `INSTALL.md`, and `MANUAL.md`
 - [x] Created Release tag `v1.0`
+
+
+## Final Submission
+All materials submitted via Blackboard by 18/12/2025. Presentation prepared for 22–29/12/2025.
